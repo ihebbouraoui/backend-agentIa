@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import multer from "multer";
 import "dotenv/config";
-import { jobService , candidateService , recruiterSearchService , getCoverLettre , candidateMatchService } from "./services/jobService.js";
+import { jobService , candidateService  , getCoverLettre , candidateMatchService } from "./services/jobService.js";
 import pdf from 'pdf-parse-fork';
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() }); 
